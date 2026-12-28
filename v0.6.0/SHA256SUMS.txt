@@ -1,0 +1,1 @@
+e5de19fe8f27b89daa85f8c1b51ef6ecd78654131d4f29bdb4c444e224fe58e0  kdeconnect-cosmic-v0.6.0-linux-x86_64.tar.gz
