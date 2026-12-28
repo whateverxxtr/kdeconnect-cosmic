@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Packaging & installer outputs
+AppDir/
+*.AppImage
+*.pkg.tar.*
+*.zip
+*.tar.gz
+appimagetool*
+pkg/
+src/*.orig
+
+# Editor & OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
