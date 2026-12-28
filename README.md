@@ -14,7 +14,7 @@
 [![Protocol](https://img.shields.io/badge/KDE%20Connect-Protocol%20v8%20%2F%20v7-94EBEB?style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-[📥 İndir (Releases)](https://github.com/whateverxxtr/kdeconnect-cosmic/releases/latest) · [📱 Android Uygulaması (Kotlin / Compose)](https://github.com/whateverxxtr/kdeconnect-cosmic-android)
+[📥 Linux x86_64 İndir (`v0.6.0`)](https://github.com/whateverxxtr/kdeconnect-cosmic/raw/downloads/v0.6.0/kdeconnect-cosmic-v0.6.0-linux-x86_64.tar.gz) · [🏷️ Releases](https://github.com/whateverxxtr/kdeconnect-cosmic/releases/latest) · [📱 Android Uygulaması (Kotlin / Compose)](https://github.com/whateverxxtr/kdeconnect-cosmic-android)
 
 </div>
 
